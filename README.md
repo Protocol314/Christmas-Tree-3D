@@ -22,7 +22,7 @@ ChristmasTree3D/
 
 ## 실행 방법
 
-1. 압축을 풀고 MATLAB의 현재 작업 폴더를 `ChristmasTree3D`로 이동합니다.
+1. 압축을 풀고 MATLAB의 현재 작업 폴더를 `Christmas-Tree-3D`로 이동합니다.
 2. 명령 창에서 아래 명령을 실행합니다.
 
 ```matlab
